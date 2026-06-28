@@ -1,0 +1,19 @@
+{
+  "name": "spare-producthunt-qa-assignment",
+  "version": "1.0.0",
+  "description": "QA engineering assignment for Product Hunt covering exploratory testing, Playwright E2E automation, and GraphQL API testing.",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:api": "bun test api",
+    "test:all": "bun run test:e2e && bun run test:api"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/bun": "latest"
+  }
+}
